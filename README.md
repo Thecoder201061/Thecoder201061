@@ -1,4 +1,4 @@
-[![Thecoder201061 — I build design tools for coding agents. A copper eclipse with a moving band of light.](./transit.svg)](https://thecoder201061.github.io/pinlens-mcp/#compare)
+[![Thecoder201061 — ASCII developer identity, open source and AI agents](./identity.svg)](https://thecoder201061.github.io/pinlens-mcp/#compare)
 
 # Thecoder201061
 
